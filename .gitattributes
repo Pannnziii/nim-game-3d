@@ -1,0 +1,7 @@
+# Giu nguyen byte cua tep YAML cua Unity, khong doi ky tu xuong dong
+*.unity        -text
+*.prefab       -text
+*.mat          -text
+*.asset        -text
+*.meta         -text
+*.inputactions -text
