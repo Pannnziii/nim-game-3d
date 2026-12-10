@@ -1,0 +1,44 @@
+# Unity: thu muc sinh ra tu dong
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# IDE
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Tep sinh ra khi build / nang cap
+*_BurstDebugInformation_DoNotShip*
+*_BackUpThisFolder_ButDontShipItWithYourGame*
+UpgradeLog*.htm
+UpgradeLog*.XML
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+
+# He dieu hanh
+.DS_Store
+Thumbs.db
